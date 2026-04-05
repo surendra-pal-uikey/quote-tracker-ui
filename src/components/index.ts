@@ -1,2 +1,4 @@
 import SideBar from "./SideBar";
-export { SideBar };
+import QuoteList from "./QuoteList";
+
+export { SideBar, QuoteList };

@@ -5,7 +5,7 @@ import {
   UserOutlined,
 } from "@ant-design/icons";
 import { Button, Layout, theme, Image, type ImageProps } from "antd";
-import { SideBar } from "./components";
+import { QuoteList, SideBar } from "./components";
 import logo from "./assets/hero.png";
 
 const { Header, Sider, Content, Footer } = Layout;
@@ -84,12 +84,11 @@ const App: React.FC = () => {
             style={{
               margin: "24px 16px",
               padding: 24,
-              minHeight: 280,
               background: colorBgContainer,
               borderRadius: borderRadiusLG,
             }}
           >
-            Content
+            <QuoteList />
           </Content>
         </Layout>
         <Footer style={footerStyle}>Footer</Footer>
