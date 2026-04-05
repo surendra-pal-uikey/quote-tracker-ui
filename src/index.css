@@ -1,5 +1,5 @@
 .app {
-  height: 100vh;
+  height: 98vh;
   width: 100%;
   background-color: #f5f5f5;
 }
@@ -37,4 +37,13 @@
   align-items: center;
   justify-content: space-between;
   width: 100%;
+}
+
+.logo-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 5vh;
+  gap: 5px;
 }
